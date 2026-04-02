@@ -1,0 +1,23 @@
+<div class="min-h-screen overflow-hidden bg-slate-900 text-white">
+  <div
+    class="absolute inset-0 bg-[url('/images/pending-background.png')] bg-cover bg-center"
+    aria-hidden="true"
+  ></div>
+  <div class="absolute inset-0 bg-slate-900/60" aria-hidden="true"></div>
+
+  <div class="relative flex min-h-screen items-center justify-center px-6 py-10">
+    <div class="max-w-2xl rounded-2xl border border-white/15 bg-slate-900/70 px-8 py-10 text-center shadow-2xl backdrop-blur">
+      <h1 class="text-3xl font-semibold tracking-tight">Account Pending Approval</h1>
+      <p class="mt-4 text-base text-slate-200">
+        An administrator will assign your role soon. You will be able to access your dashboard after the
+        admin validates your account.
+      </p>
+      <a
+        routerLink="/auth/login"
+        class="mt-6 inline-flex items-center justify-center rounded-lg bg-white/10 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/20"
+      >
+        Back to Login
+      </a>
+    </div>
+  </div>
+</div>

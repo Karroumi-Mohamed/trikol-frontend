@@ -1,0 +1,72 @@
+<div class="min-h-screen bg-gradient-to-br from-gray-900 via-slate-800 to-gray-900 text-white">
+  <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col gap-16">
+    <header class="flex items-center justify-between">
+      <div class="text-2xl font-bold tracking-tight">Tricol Portal</div>
+      <div class="flex items-center gap-3">
+        <a routerLink="/auth/login" class="px-4 py-2 text-sm font-medium text-white/80 hover:text-white">Login</a>
+        <a routerLink="/auth/register" class="px-4 py-2 text-sm font-medium text-gray-900 bg-white rounded-full hover:bg-gray-100">Register</a>
+      </div>
+    </header>
+
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs uppercase tracking-wide">
+          Secure Supply & Stock Suite
+        </div>
+        <h1 class="text-4xl lg:text-5xl font-bold leading-tight">
+          Run your procurement, stock, and production flows with confidence.
+        </h1>
+        <p class="text-white/80 text-lg leading-relaxed">
+          Authenticated, permission-driven workspace for suppliers, products, orders, and stock—built for Tricol's teams.
+        </p>
+        <div class="flex flex-wrap items-center gap-3">
+          <ng-container *ngIf="isAuthed(); else authCtas">
+            <button (click)="goDashboard()" class="px-5 py-3 rounded-full bg-white text-gray-900 font-semibold hover:bg-gray-100">
+              Go to dashboard
+            </button>
+          </ng-container>
+          <ng-template #authCtas>
+            <a routerLink="/auth/login" class="px-5 py-3 rounded-full bg-white text-gray-900 font-semibold hover:bg-gray-100">
+              Login
+            </a>
+            <a routerLink="/auth/register" class="px-5 py-3 rounded-full border border-white/40 text-white font-semibold hover:bg-white/10">
+              Create account
+            </a>
+          </ng-template>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-4 text-sm">
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="text-2xl font-bold">Suppliers</div>
+            <p class="text-white/70 mt-1">Manage profiles, contracts, and approvals.</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="text-2xl font-bold">Orders</div>
+            <p class="text-white/70 mt-1">Track, validate, receive, and control costs.</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="text-2xl font-bold">Stock</div>
+            <p class="text-white/70 mt-1">FIFO visibility, alerts, and movements.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -inset-6 bg-gradient-to-br from-indigo-500/20 via-purple-500/10 to-sky-500/20 blur-3xl"></div>
+        <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6 shadow-2xl backdrop-blur">
+          <div class="grid grid-cols-2 gap-4 text-sm text-white/90">
+            <div class="bg-white/10 rounded-xl p-4">
+              <div class="text-xs uppercase text-white/60">Live</div>
+              <div class="text-xl font-semibold">Suppliers</div>
+              <div class="text-3xl font-bold mt-1">+20</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-4">
+              <div class="text-xs uppercase text-white/60">Live</div>
+              <div class="text-xl font-semibold">Orders</div>
+              <div class="text-3xl font-bold mt-1">+20</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
